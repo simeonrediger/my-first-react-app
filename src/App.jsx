@@ -1,7 +1,12 @@
 import './App.css';
+import Greeting from './components/Greeting.jsx';
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <Greeting />
+    </>
+  );
 }
 
 export default App;
